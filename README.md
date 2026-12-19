@@ -41,7 +41,8 @@ The project uses the following technologies and Python libraries:
 ## 4. Dataset Description
 
 The project uses the `diabetes.csv` dataset, which contains 768 records and 9 columns.
-GET HERE `https://drive.google.com/file/d/1thSxj95Tfgz6I1KOFsmXz4OHv8FcLHk4/view?usp=drive_link`
+GET HERE: https://drive.google.com/file/d/1thSxj95Tfgz6I1KOFsmXz4OHv8FcLHk4/view?usp=drive_link
+
 The dataset includes eight input features and one target variable. 
 
 ### Input Features
